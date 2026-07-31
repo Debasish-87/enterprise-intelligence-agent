@@ -1,4 +1,4 @@
-# EIA — Enterprise Intelligence Agent
+# Enterprise Intelligence Agent - ( AI Agent )
 
 An enterprise-grade AI backend built with **FastAPI**, **LangGraph**, and **Hybrid Retrieval-Augmented Generation (Hybrid RAG)**. The system intelligently routes user requests to the appropriate execution engine—Knowledge Retrieval, SQL Database, or Calculator—and produces grounded, validated, and cited responses.
 
